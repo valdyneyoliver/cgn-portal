@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18",
+  "atualizado_em": "2026-12-19",
   "fonte": "RAWG",
   "jogos": [
     {
@@ -66,6 +66,18 @@
         "PC"
       ],
       "link_rawg": "https://rawg.io/games/usual-june"
+    },
+    {
+      "id": 1021412,
+      "nome": "Broken Sword - The Smoking Mirror: Reforged",
+      "slug": "broken-sword-the-smoking-mirror-reforged",
+      "data": "2027-01-20",
+      "data_formatada": "20/01/2027",
+      "imagem": "https://media.rawg.io/media/screenshots/69c/69cea4faefdae5c438881fd6077b5b23.jpg",
+      "plataformas": [
+        "PC"
+      ],
+      "link_rawg": "https://rawg.io/games/broken-sword-the-smoking-mirror-reforged"
     },
     {
       "id": 1020761,
