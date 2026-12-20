@@ -3722,6 +3722,35 @@ body.modo-claro .cgn-article-view .related-card{
 
 </style>
 
+
+<style id="cgn-christmas-theme">
+/* Apenas neve: mantém intactos o visual e os componentes do site */
+.cgn-xmas-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  overflow: hidden;
+}
+.cgn-xmas-flake {
+  position: absolute;
+  top: -24px;
+  color: rgba(255,255,255,.82);
+  text-shadow: 0 0 6px rgba(210,235,255,.55);
+  animation: cgnXmasFall linear infinite;
+  user-select: none;
+  will-change: transform;
+}
+@keyframes cgnXmasFall {
+  0% { transform: translate3d(0,-5vh,0) rotate(0deg); }
+  50% { transform: translate3d(22px,50vh,0) rotate(180deg); }
+  100% { transform: translate3d(-12px,110vh,0) rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cgn-xmas-flake { animation: none !important; display: none; }
+}
+</style>
+
 </head>
 
 
@@ -5589,6 +5618,37 @@ if (themeToggle) {
 
 
 
+
+
+<script id="cgn-christmas-effects">
+(() => {
+  if (document.getElementById('cgn-xmas-effects-ready')) return;
+  const marker = document.createElement('meta');
+  marker.id = 'cgn-xmas-effects-ready';
+  document.head.appendChild(marker);
+
+  const snow = document.createElement('div');
+  snow.className = 'cgn-xmas-snow';
+  snow.setAttribute('aria-hidden', 'true');
+
+  const mobile = window.matchMedia('(max-width: 700px)').matches;
+  const count = mobile ? 20 : 38;
+
+  for (let i = 0; i < count; i++) {
+    const flake = document.createElement('span');
+    flake.className = 'cgn-xmas-flake';
+    flake.textContent = i % 4 === 0 ? '❄' : '•';
+    flake.style.left = Math.random() * 100 + '%';
+    flake.style.fontSize = (7 + Math.random() * 13) + 'px';
+    flake.style.opacity = (.25 + Math.random() * .55).toFixed(2);
+    flake.style.animationDuration = (12 + Math.random() * 16) + 's';
+    flake.style.animationDelay = (-Math.random() * 25) + 's';
+    snow.appendChild(flake);
+  }
+
+  document.body.appendChild(snow);
+})();
+</script>
 
 </body>
 
