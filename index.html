@@ -2422,9 +2422,11 @@ body.modo-claro #themeToggle {
       flex: 0 0 38%;
       width: 38%;
       height: auto;
-      min-height: 178px;
+      aspect-ratio: 16 / 9;
+      min-height: 0;
+      max-height: none;
       object-fit: cover;
-      align-self: stretch;
+      align-self: center;
     }
 
     .home-news-column .news-card-horizontal .card-content {
@@ -2530,7 +2532,10 @@ body.modo-claro #themeToggle {
       .home-news-column .news-card-horizontal > img {
         flex-basis: 36%;
         width: 36%;
-        min-height: 145px;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        min-height: 0;
+        object-fit: cover;
       }
       .home-news-column .news-card-horizontal .card-content {
         padding: 12px;
