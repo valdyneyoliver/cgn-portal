@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-23",
   "fonte": "RAWG",
   "jogos": [
     {
@@ -28,6 +28,20 @@
         "PlayStation"
       ],
       "link_rawg": "https://rawg.io/games/ananta"
+    },
+    {
+      "id": 1018094,
+      "nome": "Stranger Than Heaven",
+      "slug": "stranger-than-heaven",
+      "data": "2027-01-15",
+      "data_formatada": "15/01/2027",
+      "imagem": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
+      "plataformas": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "link_rawg": "https://rawg.io/games/stranger-than-heaven"
     },
     {
       "id": 1021136,
@@ -342,7 +356,7 @@
       "slug": "the-expanse-osiris-reborn",
       "data": "2027-03-27",
       "data_formatada": "27/03/2027",
-      "imagem": "https://media.rawg.io/media/screenshots/676/676565b4628547e14d7b4467b4bf5921.jpg",
+      "imagem": "https://media.rawg.io/media/screenshots/06f/06f914c132e93076fb6b4919b83357a0.jpg",
       "plataformas": [
         "PC",
         "PlayStation",
