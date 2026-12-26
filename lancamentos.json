@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25",
+  "atualizado_em": "2026-12-26",
   "fonte": "RAWG",
   "jogos": [
     {
@@ -42,6 +42,18 @@
         "Xbox"
       ],
       "link_rawg": "https://rawg.io/games/stranger-than-heaven"
+    },
+    {
+      "id": 1021515,
+      "nome": "POLYARIS",
+      "slug": "polyaris",
+      "data": "2027-01-18",
+      "data_formatada": "18/01/2027",
+      "imagem": "https://media.rawg.io/media/screenshots/0f2/0f2a47d0445fef1b82a6b0e42e602d66.jpg",
+      "plataformas": [
+        "PC"
+      ],
+      "link_rawg": "https://rawg.io/games/polyaris"
     },
     {
       "id": 1021136,
@@ -270,6 +282,20 @@
       "link_rawg": "https://rawg.io/games/tomb-raider-legacy-of-atlantis"
     },
     {
+      "id": 1015575,
+      "nome": "Persona 4 Revival",
+      "slug": "persona-4-revival",
+      "data": "2027-02-18",
+      "data_formatada": "18/02/2027",
+      "imagem": "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg",
+      "plataformas": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "link_rawg": "https://rawg.io/games/persona-4-revival"
+    },
+    {
       "id": 471026,
       "nome": "Fable",
       "slug": "fable2020",
@@ -297,6 +323,20 @@
         "Switch"
       ],
       "link_rawg": "https://rawg.io/games/trine-6-together-in-time"
+    },
+    {
+      "id": 1021532,
+      "nome": "Wo Long 2: Wings of Ember",
+      "slug": "wo-long-2-wings-of-ember",
+      "data": "2027-03-04",
+      "data_formatada": "04/03/2027",
+      "imagem": "https://media.rawg.io/media/screenshots/153/1539bc00fa7b560b2bab7b5c6b8914b5.jpg",
+      "plataformas": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "link_rawg": "https://rawg.io/games/wo-long-2-wings-of-ember"
     },
     {
       "id": 1018060,
